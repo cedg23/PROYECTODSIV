@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Perfil - Zogley</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/index/reset.css">
+    <link rel="stylesheet" href="css/index/tipografia.css">
+    <link rel="stylesheet" href="css/perfil/editarPerfil.css">
+</head>
+
+<body>
+    <main class="perfil-container">
+        <a href="index.html" class="volver-inicio" style="color: black;">← Volver al inicio</a>
+        <!-- Encabezado del perfil -->
+        <div class="perfil-header">
+            <div class="avatar">
+                <svg class="icono-avatar" aria-hidden="true">
+                    <use href="Recursos/Iconos/iconos.svg#icon-user"></use>
+                </svg>
+            </div>
+
+            <div id="infoHead">
+                <div class="info-usuario"> 
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Formulario de edición -->
+        <div class="form-container">
+            <h2>Editar Perfil</h2>
+            <div id="usuarioInformacion">
+            
+            </div>
+        </div>
+            
+        <!-- Sección de acciones -->
+        <div class="acciones-container">
+            <button class="btn-accion btn-cerrar-sesion" onclick="cerrarSesion()">
+                Cerrar Sesión
+            </button>
+        </div>
+    </main>
+    <script src="js/scriptApi.js"></script>
+    <script src="js/editarPerfil.js"></script>
+</body>
+</html>
